@@ -1,5 +1,5 @@
 {
-  "version": "54",
+  "version": "55",
   "resources": {
     "sites.cp311-win_amd64.pyd": {
       "type": "auth",
@@ -121,6 +121,18 @@
       "version": "3.0.11"
     },
     "sites.cpython-314t-x86_64-linux-gnu.so": {
+      "type": "auth",
+      "platform": "Linux",
+      "target": "app/application/site",
+      "version": "3.0.11"
+    },
+    "sites.cpython-314-aarch64-linux-musl.so": {
+      "type": "auth",
+      "platform": "Arm64",
+      "target": "app/application/site",
+      "version": "3.0.11"
+    },
+    "sites.cpython-314-x86_64-linux-musl.so": {
       "type": "auth",
       "platform": "Linux",
       "target": "app/application/site",
